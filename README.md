@@ -131,7 +131,7 @@ Generated from the [vibe-market.ing MCP directory](https://vibe-market.ing/mcps)
 ## Design
 
 - **[MartLLM MCP Server](https://martllm.com/docs/mcp)** ☁️ 💵
-  Hosted remote server at https://api.martllm.com/mcp. Reads a product or store page into structured JSON (name, price, description, up to 12 images), then renders packshots, lifestyle edits and ad video over one endpoint. Paid, prepaid from $5, each call quoted with a cost ceiling.
+  Hosted remote server at https://api.martllm.com/mcp. Reads a product or store page into structured JSON (name, price, description, up to 8 photos), then renders packshots, lifestyle edits and ad video over one endpoint. Paid, prepaid from $5, each call quoted with a cost ceiling.
   [Setup and tool list →](https://martllm.com/docs/mcp)
 
 - **[Canva MCP Server](https://www.canva.dev/docs/apps/mcp/)** ☁️ 🧩
